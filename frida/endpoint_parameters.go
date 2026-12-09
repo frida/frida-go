@@ -1,5 +1,7 @@
 package frida
 
+//lint:file-ignore ST1003 Go 1.26 cgo emits underscore-named malloc helpers attributed to this file
+
 //#include "authentication-service.h"
 import "C"
 import (
